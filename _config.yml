@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # TODO: paste Tina's Google Scholar profile URL
+  googlescholar    : "https://scholar.google.com/citations?user=zMBKggoAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0005-4078-4297"
