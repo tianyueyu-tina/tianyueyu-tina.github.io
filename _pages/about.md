@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student in [Chemical and Biomolecular Engineering](https://www.chemeng.ucla.edu/) at the University of California, Los Angeles (UCLA), working with Prof. Yoram Cohen and Prof. Samanvaya Srivastava.
+I am a PhD student in [Chemical and Biomolecular Engineering](https://www.chemeng.ucla.edu/) at the University of California, Los Angeles (UCLA), advised by Prof. Samanvaya Srivastava and co-advised by Prof. Yoram Cohen and Prof. Panagiotis D. Christofides.
 
 My research sits where **water treatment** meets **polymer and soft-materials science**. In water treatment, I study how coagulation can be used as pretreatment for membrane filtration, so that reverse osmosis (RO) can treat challenging sources such as municipal wastewater for water reuse. In materials, I have worked on polyelectrolyte hydrogels and bioadhesives that can cure under water.
 
