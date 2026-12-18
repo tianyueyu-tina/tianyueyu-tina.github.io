@@ -309,6 +309,12 @@
     white-space: nowrap;
   }
 
+  /* Sidebar items that may be long (school name, email) wrap instead of being cut off. */
+  li.author__wrap {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
