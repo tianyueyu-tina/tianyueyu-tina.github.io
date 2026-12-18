@@ -11,7 +11,7 @@ Reverse osmosis (RO) can turn municipal wastewater into reusable water, but susp
 
 Inline coagulation in coiled pipes
 ------
-As part of a pilot project treating secondary effluent, I study inline coagulation, in which the coagulant is dosed directly into the pipe and flocs form within seconds as the water flows through helical coils, followed by hydrocyclone separation and membrane filtration. I connect the coil hydraulics (residence time, shear and mixing) to floc growth and to how well the downstream separation works.
+As part of a pilot project treating secondary effluent, I study inline coagulation, in which the coagulant is dosed directly into the pipe and flocs form within seconds as the water flows through helical coils before membrane filtration. I connect the coil hydraulics (residence time, shear and mixing) to floc growth and to how well the downstream filtration works.
 
 Polyelectrolyte hydrogels and bioadhesives
 ------
