@@ -14,7 +14,7 @@ My research sits where **water treatment** meets **polymer and soft-materials sc
 Research interests
 ------
 * Water treatment and water reuse
-* Coagulation and flocculation, including inline (pipe-flow) coagulation
+* Coagulation and flocculation
 * Membrane filtration and RO feed pretreatment
 * Polyelectrolytes, complex coacervates and hydrogels
 
